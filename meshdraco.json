@@ -1,0 +1,30 @@
+{
+    "name": "meshdraco",
+    "version": "1.0.0",
+    "description": "Draco decompression of glTF models",
+    "filters": [
+        "gltfdraco"
+    ],
+    "help": "This filter decompresses the geometry of glTF models stored with Draco (KHR_draco_mesh_compression). meshgltf reads the model, sends it here when it needs to, and takes it back to draw it with mesh3d.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/meshdraco",
+    "projects": [
+        "gpac",
+        "draco"
+    ],
+    "filter_source": {
+        "gltfdraco": "dec_draco.c"
+    },
+    "extension": {},
+    "dependencies": {
+        "bevara:meshgltf": "^1.1.0"
+    },
+    "using": ["mm_solver_minimal_1.0.1", "mm_solver_minimal_1.0.8", "mm_solver_minimal_1.0.9", "mm_solver_minimal_1.0.10", "mm_solver_1.0.1", "mm_solver_1.0.2", "mm_solver_1.0.3", "mm_solver_1.0.4", "mm_solver_1.0.5", "mm_solver_1.0.6", "mm_solver_1.0.7", "mm_solver_1.0.8", "mm_solver_1.0.9", "mm_solver_1.0.10", "mm_solver_1.0.11", "mm_solver_1.0.14", "mm_solver_1.0.15", "mm_solver_1.0.17", "mm_solver_1.0.18", "mm_solver_1.0.19", "mm_solver_1.0.20"],
+    "patents": {
+        "status": "royalty-free",
+        "note": "Draco (Google), Apache-2.0 with its grant of patents",
+        "checked": "2026-12-28"
+    }
+}

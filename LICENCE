@@ -1,0 +1,5 @@
+SPDX-License-Identifier: LGPL-2.1-or-later AND LGPL-3.0-or-later AND Apache-2.0
+
+meshdraco - Draco decompression accessor for glTF models
+
+This accessor is a combined work: its filter sources come from GPAC, Copyright (c) Telecom Paris, under LGPL-2.1-or-later, adapted by Bevara Technologies, LLC (Copyright (c) 2026 Bevara Technologies, LLC); draco_parts.* and gltf_parts.h are Bevara Technologies, LLC code under LGPL-3.0-or-later; it is linked with Draco (lib/libdraco.a, include/draco), Copyright (c) The Draco Authors, under Apache-2.0.
